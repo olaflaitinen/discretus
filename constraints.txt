@@ -6,4 +6,4 @@ isort<6
 mypy<2
 pytest<9
 ruff<1
-sphinx<9
+sphinx<10
